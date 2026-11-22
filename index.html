@@ -1,0 +1,78 @@
+<!DOCTYPE html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>UPC · Matrícula 2026-20</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f4f1ea;--ink:#14202b;--m:#5f6b76;--l:#e2ddd2;--p:#0f5c5c;--p2:#e3f0ee;--a:#c9821a;--a2:#fdf1dc;--x:#b4403a;--x2:#fbeae8}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.45 'DM Sans',system-ui,sans-serif}
+.top{background:var(--ink);color:#f4f1ea}.top div{max-width:1240px;margin:auto;padding:14px 22px;display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+.logo{font:700 26px Fraunces,Georgia,serif;letter-spacing:.5px}.logo i{font:500 12px 'DM Sans',sans-serif;letter-spacing:2px;text-transform:uppercase;opacity:.65;margin-left:12px;font-style:normal}
+.srv{font-size:12px;opacity:.75;border:1px solid #ffffff33;padding:5px 11px;border-radius:20px}
+.hero{max-width:1240px;margin:26px auto 6px;padding:0 22px}.hero h1{font:700 34px/1.1 Fraunces,Georgia,serif;margin:0 0 6px}.hero p{margin:0;color:var(--m)}
+.leg{display:flex;gap:16px;flex-wrap:wrap;margin-top:12px;font-size:12px;color:var(--m)}.leg span:before{content:"";display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:6px;background:var(--k)}
+.wrap{display:grid;grid-template-columns:1fr 350px;gap:22px;max-width:1240px;margin:18px auto 40px;padding:0 22px;align-items:start}
+.cgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(310px,1fr));gap:14px}
+.card{background:#fff;border:1px solid var(--l);border-radius:14px;padding:16px;box-shadow:0 1px 2px #14202b0a}
+.course{border-top:5px solid var(--c)}.course h2{font:600 18px/1.2 Fraunces,Georgia,serif;margin:0 0 3px}.cr{color:var(--m);font-size:12.5px}
+.sec{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:10px;margin-top:9px;border:1.5px solid var(--l);border-radius:10px;transition:.15s}
+.sec:hover{border-color:var(--c)}.sec.on{background:var(--p2);border-color:var(--p)}.sec.x{background:var(--x2);border-color:#e9b9b5}.sec.full{opacity:.55}
+.when{font-weight:700;font-size:14px}.bad{color:var(--x);font-size:12px;font-weight:700;margin-top:2px}.low{color:#9a5f08;font-weight:700}
+button{border:0;border-radius:8px;padding:9px 14px;background:var(--p);color:#fff;cursor:pointer;font:700 13px 'DM Sans',sans-serif}
+button:hover:not(:disabled){filter:brightness(1.12)}button.o{background:#fff;color:var(--p);box-shadow:inset 0 0 0 1.5px var(--p)}
+button:disabled{background:#e4e0d6;color:#8b8b86;cursor:not-allowed}
+aside{position:sticky;top:14px}aside h3{font:600 16px Fraunces,Georgia,serif;margin:0 0 8px}
+input{width:100%;padding:10px 11px;margin:0 0 9px;border:1.5px solid var(--l);border-radius:8px;font:inherit;background:#fbfaf7}input:focus{outline:0;border-color:var(--p)}
+.bar{height:8px;background:var(--l);border-radius:8px;overflow:hidden;margin:6px 0 12px}.bar i{display:block;height:100%;background:var(--p);width:0;transition:.25s}
+.g{display:grid;grid-template-columns:30px repeat(5,1fr);gap:2px;font-size:10px}.g div{min-height:24px;border-radius:4px;padding:3px;background:#faf8f3;color:var(--m)}
+.g .s{color:#fff;font-weight:700;font-size:9.5px;line-height:1.1}
+#t{position:fixed;right:18px;bottom:18px;background:var(--ink);color:#fff;padding:13px 17px;border-radius:10px;display:none;max-width:350px;z-index:9;border-left:5px solid var(--a);box-shadow:0 10px 30px #0004}
+@media(max-width:900px){.wrap{grid-template-columns:1fr}aside{position:static}.hero h1{font-size:27px}}
+</style></head><body>
+<div class="top"><div><span class="logo">UPC<i>Matrícula en línea</i></span><span class="srv">Atendido por: <b id="srv">…</b></span></div></div>
+<section class="hero"><h1>Arma tu horario 2026-20</h1><p>Elige una sección por curso. Te avisamos si dos horarios se cruzan.</p>
+<div class="leg"><span style="--k:#0f5c5c">Seleccionada</span><span style="--k:#e9b9b5">Cruce de horario</span><span style="--k:#c9821a">Pocas vacantes</span><span style="--k:#c9c5ba">Sin vacantes</span></div></section>
+<div class="wrap"><main class="cgrid" id="L"></main>
+<aside><div class="card" style="margin-bottom:14px"><h3>Tus datos</h3><input id="cod" placeholder="Código (ej. U202610123)" maxlength="12"><input id="nom" placeholder="Nombres y apellidos" maxlength="100"></div>
+<div class="card" style="margin-bottom:14px"><h3>Mi selección</h3><div id="S" class="cr">Aún no eliges cursos</div>
+<div style="display:flex;justify-content:space-between;margin-top:12px;font-weight:700"><span>Créditos</span><span><span id="C">0</span> / 22</span></div><div class="bar"><i id="P"></i></div>
+<button id="B" style="width:100%;padding:12px">Confirmar matrícula</button></div>
+<div class="card"><h3>Horario semanal</h3><div id="G" class="g"></div></div></aside></div><div id="t"></div>
+<script>
+const D=['','Lun','Mar','Mié','Jue','Vie'],$=i=>document.getElementById(i),COL=['#0f5c5c','#2f5d8a','#7a4e9c','#b4533a','#5d7a2f','#a1752a','#2f7a64','#8a3f5d'];
+let S=[],sel=new Set(),mine=[],K={};
+const esc=x=>String(x).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+function toast(m){const t=$('t');t.textContent=m;t.style.display='block';clearTimeout(t.h);t.h=setTimeout(()=>t.style.display='none',4200)}
+const by=id=>S.find(s=>s.id==id),chosen=()=>[...sel].map(by).filter(Boolean);
+const clash=s=>chosen().find(t=>t.id!=s.id&&t.dia==s.dia&&s.ini<t.fin&&t.ini<s.fin);
+const same=s=>chosen().find(t=>t.id!=s.id&&t.curso==s.curso);
+const cred=()=>chosen().reduce((a,s)=>a+ +s.creditos,0);
+function pick(id){const s=by(id);
+ if(sel.has(id)){sel.delete(id);return draw()}
+ const c=clash(s);if(c)return toast(`Cruce de horario: ${s.nombre} (sec. ${s.seccion}) coincide con ${c.nombre} (sec. ${c.seccion}), ${D[c.dia]} ${c.ini}:00–${c.fin}:00.`);
+ const o=same(s);if(o)return toast(`Ya elegiste ${s.nombre} en la sección ${o.seccion}. Quítala para cambiar de horario.`);
+ if(cred()+ +s.creditos>22)return toast('Superas el máximo de 22 créditos.');
+ sel.add(id);draw()}
+function draw(){
+ const g={};S.forEach(s=>(g[s.curso]=g[s.curso]||[]).push(s));
+ Object.keys(g).forEach((k,i)=>K[k]=COL[i%8]);
+ $('L').innerHTML=Object.values(g).map(a=>`<div class="card course" style="--c:${K[a[0].curso]}"><h2>${esc(a[0].nombre)}</h2><div class="cr">${esc(a[0].curso)} · ${a[0].creditos} créditos</div>`+a.map(s=>{
+  const on=sel.has(s.id),done=mine.includes(s.id),c=!on&&clash(s),o=!on&&same(s),full=s.vacantes<=0;
+  const lbl=done?'Inscrito':on?'Quitar':full?'Sin vacantes':'Agregar';
+  return `<div class="sec${on||done?' on':''}${c?' x':''}${full&&!done?' full':''}"><div><div class="when">Sec. ${esc(s.seccion)} · ${D[s.dia]} ${s.ini}:00–${s.fin}:00</div><div class="cr">${esc(s.docente)} · <span class="${s.vacantes>0&&s.vacantes<=5?'low':''}">${s.vacantes} vacantes</span></div>${c?`<div class="bad">Cruce con ${esc(c.nombre)}</div>`:''}${o?'<div class="cr">Ya elegiste otra sección</div>':''}</div><button class="${on?'o':''}" ${done||full||mine.length?'disabled':''} onclick="pick(${s.id})">${lbl}</button></div>`}).join('')+'</div>').join('');
+ const ch=chosen();$('S').innerHTML=ch.length?ch.map(s=>`<div style="padding:5px 0;border-bottom:1px solid var(--l);color:var(--ink)"><b style="color:${K[s.curso]}">●</b> ${esc(s.nombre)} · Sec. ${esc(s.seccion)}</div>`).join(''):'Aún no eliges cursos';
+ $('C').textContent=cred();$('P').style.width=Math.min(100,cred()/22*100)+'%';
+ const src=mine.length?S.filter(x=>mine.includes(x.id)):ch;
+ let h='<div></div>'+D.slice(1).map(d=>`<div style="text-align:center"><b>${d}</b></div>`).join('');
+ for(let t=8;t<16;t++){h+=`<div>${t}h</div>`;for(let d=1;d<=5;d++){const s=src.find(x=>x.dia==d&&t>=x.ini&&t<x.fin);h+=s?`<div class="s" style="background:${K[s.curso]}">${esc(s.curso)}</div>`:'<div></div>'}}
+ $('G').innerHTML=h;$('B').disabled=!ch.length||mine.length>0}
+async function load(){const d=await (await fetch('api.php?a=cursos')).json();
+ S=d.secciones.map(s=>({...s,id:+s.id,dia:+s.dia,ini:+s.ini,fin:+s.fin,vacantes:+s.vacantes}));$('srv').textContent=d.servidor;draw()}
+$('cod').onchange=async()=>{const c=$('cod').value.trim();mine=[];sel.clear();
+ if(c.length>=6){const d=await (await fetch('api.php?a=mis&codigo='+encodeURIComponent(c))).json();mine=(d.ids||[]).map(Number)}draw()};
+$('B').onclick=async()=>{
+ const b={codigo:$('cod').value.trim(),nombre:$('nom').value.trim(),ids:[...sel]};
+ if(!b.codigo||!b.nombre)return toast('Ingresa tu código y nombre.');
+ $('B').disabled=true;
+ try{const r=await fetch('api.php?a=matricular',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(b)}),d=await r.json();
+  toast(d.mensaje+' (servidor '+d.servidor+')');if(r.ok){sel.clear();mine=b.ids}}catch(e){toast('No se pudo conectar. Intenta de nuevo.')}
+ await load().catch(()=>{});draw()};
+load().catch(()=>toast('No se pudieron cargar los cursos.'));
+</script></body></html>
