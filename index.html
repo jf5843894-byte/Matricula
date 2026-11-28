@@ -1,78 +1,120 @@
-<!DOCTYPE html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>UPC · Matrícula 2026-20</title>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<!DOCTYPE html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>UPC · Portal de matrícula</title>
 <style>
-:root{--bg:#f4f1ea;--ink:#14202b;--m:#5f6b76;--l:#e2ddd2;--p:#0f5c5c;--p2:#e3f0ee;--a:#c9821a;--a2:#fdf1dc;--x:#b4403a;--x2:#fbeae8}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.45 'DM Sans',system-ui,sans-serif}
-.top{background:var(--ink);color:#f4f1ea}.top div{max-width:1240px;margin:auto;padding:14px 22px;display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
-.logo{font:700 26px Fraunces,Georgia,serif;letter-spacing:.5px}.logo i{font:500 12px 'DM Sans',sans-serif;letter-spacing:2px;text-transform:uppercase;opacity:.65;margin-left:12px;font-style:normal}
-.srv{font-size:12px;opacity:.75;border:1px solid #ffffff33;padding:5px 11px;border-radius:20px}
-.hero{max-width:1240px;margin:26px auto 6px;padding:0 22px}.hero h1{font:700 34px/1.1 Fraunces,Georgia,serif;margin:0 0 6px}.hero p{margin:0;color:var(--m)}
-.leg{display:flex;gap:16px;flex-wrap:wrap;margin-top:12px;font-size:12px;color:var(--m)}.leg span:before{content:"";display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:6px;background:var(--k)}
-.wrap{display:grid;grid-template-columns:1fr 350px;gap:22px;max-width:1240px;margin:18px auto 40px;padding:0 22px;align-items:start}
-.cgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(310px,1fr));gap:14px}
-.card{background:#fff;border:1px solid var(--l);border-radius:14px;padding:16px;box-shadow:0 1px 2px #14202b0a}
-.course{border-top:5px solid var(--c)}.course h2{font:600 18px/1.2 Fraunces,Georgia,serif;margin:0 0 3px}.cr{color:var(--m);font-size:12.5px}
-.sec{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:10px;margin-top:9px;border:1.5px solid var(--l);border-radius:10px;transition:.15s}
-.sec:hover{border-color:var(--c)}.sec.on{background:var(--p2);border-color:var(--p)}.sec.x{background:var(--x2);border-color:#e9b9b5}.sec.full{opacity:.55}
-.when{font-weight:700;font-size:14px}.bad{color:var(--x);font-size:12px;font-weight:700;margin-top:2px}.low{color:#9a5f08;font-weight:700}
-button{border:0;border-radius:8px;padding:9px 14px;background:var(--p);color:#fff;cursor:pointer;font:700 13px 'DM Sans',sans-serif}
-button:hover:not(:disabled){filter:brightness(1.12)}button.o{background:#fff;color:var(--p);box-shadow:inset 0 0 0 1.5px var(--p)}
-button:disabled{background:#e4e0d6;color:#8b8b86;cursor:not-allowed}
-aside{position:sticky;top:14px}aside h3{font:600 16px Fraunces,Georgia,serif;margin:0 0 8px}
-input{width:100%;padding:10px 11px;margin:0 0 9px;border:1.5px solid var(--l);border-radius:8px;font:inherit;background:#fbfaf7}input:focus{outline:0;border-color:var(--p)}
-.bar{height:8px;background:var(--l);border-radius:8px;overflow:hidden;margin:6px 0 12px}.bar i{display:block;height:100%;background:var(--p);width:0;transition:.25s}
-.g{display:grid;grid-template-columns:30px repeat(5,1fr);gap:2px;font-size:10px}.g div{min-height:24px;border-radius:4px;padding:3px;background:#faf8f3;color:var(--m)}
-.g .s{color:#fff;font-weight:700;font-size:9.5px;line-height:1.1}
-#t{position:fixed;right:18px;bottom:18px;background:var(--ink);color:#fff;padding:13px 17px;border-radius:10px;display:none;max-width:350px;z-index:9;border-left:5px solid var(--a);box-shadow:0 10px 30px #0004}
-@media(max-width:900px){.wrap{grid-template-columns:1fr}aside{position:static}.hero h1{font-size:27px}}
+:root{--navy:#122844;--blue:#2457c5;--b2:#eaf1ff;--ink:#1d2939;--m:#667085;--l:#e4e9f1;--bg:#f5f7fb;--g:#16834b;--r:#b42318;--a:#946200}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.45 Inter,'Segoe UI',Arial,sans-serif}button,input,select{font:inherit}button{cursor:pointer}[hidden]{display:none!important}
+.shell{display:grid;grid-template-columns:250px 1fr;min-height:100vh}.side{background:var(--navy);color:#dbe5f2;padding:22px 14px;display:flex;flex-direction:column;position:sticky;top:0;height:100vh}
+.brand{display:flex;gap:10px;align-items:center;padding:4px 10px 24px;color:#fff;font-weight:800;font-size:20px}.mark{height:38px;width:38px;border-radius:10px;background:#3d70d8;display:grid;place-items:center;font-size:12px;font-weight:900}
+.brand small{display:block;font-size:9px;color:#aebdd1;letter-spacing:1.5px;font-weight:600}
+.nb{border:0;background:0;color:#c7d3e2;width:100%;text-align:left;padding:11px 13px;border-radius:8px;margin:2px 0}.nb:hover,.nb.on{background:#233f65;color:#fff}.nb.on{box-shadow:inset 3px 0 #72a1ff}
+.who{margin-top:auto;border-top:1px solid #2a405e;padding-top:14px;font-size:12px;color:#9fb0c5}.who b{display:block;color:#fff;font-size:13px}.who button{margin-top:10px;background:#233f65;color:#fff;border:0;border-radius:7px;padding:7px 12px}
+.top{height:60px;background:#fff;border-bottom:1px solid var(--l);display:flex;justify-content:space-between;align-items:center;padding:0 28px;position:sticky;top:0;z-index:5;color:var(--m);font-size:12px}
+.pill{background:var(--b2);color:#3159a5;border:1px solid #dce7ff;padding:6px 10px;border-radius:7px;font-weight:700}.ct{padding:24px 28px 50px;max-width:1400px}
+h1{margin:0 0 4px;font-size:24px;color:var(--navy)}.sub{color:var(--m);margin:0 0 18px}.card{background:#fff;border:1px solid var(--l);border-radius:12px;padding:16px}
+.two{display:grid;grid-template-columns:1fr 330px;gap:18px;align-items:start}.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:14px}
+.course{border-top:4px solid var(--c)}.course h3{margin:0 0 2px;font-size:15px}.cr{color:var(--m);font-size:12px}
+.sec{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:9px;margin-top:8px;border:1.5px solid var(--l);border-radius:9px}.sec.on{background:var(--b2);border-color:var(--blue)}.sec.x{background:#fef3f2;border-color:#fda29b}.sec.full{opacity:.55}
+.bad{color:var(--r);font-size:12px;font-weight:700}.low{color:var(--a);font-weight:700}
+button.p{border:0;border-radius:8px;padding:8px 13px;background:var(--blue);color:#fff;font-weight:700}button.p.o{background:#fff;color:var(--blue);box-shadow:inset 0 0 0 1.5px var(--blue)}button.p:disabled{background:#e4e7ec;color:#98a2b3;cursor:not-allowed}
+input,select{width:100%;padding:10px;border:1.5px solid var(--l);border-radius:8px;background:#fff}input:focus,select:focus{outline:0;border-color:var(--blue)}
+.bar{height:8px;background:var(--l);border-radius:8px;overflow:hidden}.bar i{display:block;height:100%;background:var(--blue)}
+.g{display:grid;grid-template-columns:34px repeat(5,1fr);gap:2px;font-size:10px}.g div{min-height:26px;border-radius:4px;padding:3px;background:#f8f9fb;color:var(--m)}.g .s{color:#fff;font-weight:700}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-bottom:16px}.stat b{display:block;font-size:28px;color:var(--navy)}
+table{width:100%;border-collapse:collapse}th,td{text-align:left;padding:9px 8px;border-bottom:1px solid var(--l)}th{font-size:11px;color:var(--m);letter-spacing:.8px}
+#L{min-height:100vh;display:grid;grid-template-columns:1.1fr 1fr}
+.lh{background:radial-gradient(circle at 18% 12%,#2d63c8 0,transparent 45%),radial-gradient(circle at 88% 88%,#1b6fb5 0,transparent 42%),var(--navy);color:#fff;padding:48px 56px;display:flex;flex-direction:column;justify-content:center;position:relative;overflow:hidden}
+.lh:after{content:"";position:absolute;inset:0;background-image:linear-gradient(#ffffff0d 1px,transparent 1px),linear-gradient(90deg,#ffffff0d 1px,transparent 1px);background-size:36px 36px;pointer-events:none}
+.lh>*{position:relative;z-index:1}.lh .brand{color:#fff;padding:0 0 34px;font-size:22px}.lh h2{font-size:34px;line-height:1.15;margin:0 0 12px;max-width:440px}.lh p{color:#c9d7ec;max-width:430px;margin:0 0 26px}
+.lh ul{list-style:none;padding:0;margin:0 0 30px;display:flex;gap:14px;flex-wrap:wrap}.lh li{background:#ffffff14;border:1px solid #ffffff26;border-radius:12px;padding:12px 16px;color:#dbe5f2}.lh li b{display:block;font-size:26px;color:#fff}
+.lf{display:grid;place-items:center;padding:30px;background:var(--bg)}.lf .card{width:100%;max-width:400px;padding:30px;box-shadow:0 12px 34px #12284418}.lf h3{margin:0;font-size:22px;color:var(--navy)}
+.tabs{display:grid;grid-template-columns:1fr 1fr;background:#eef1f6;border-radius:10px;padding:4px;margin:16px 0 6px}.tabs button{border:0;background:0;padding:10px;border-radius:8px;font-weight:700;color:var(--m)}.tabs .on{background:#fff;color:var(--blue);box-shadow:0 1px 4px #0002}
+.lf label{display:block;font-weight:600;margin:12px 0 5px}.hint{font-size:12px;color:var(--m);margin-top:4px}.hint.ok{color:var(--g)}.hint.no{color:var(--r)}
+.note{background:var(--b2);border:1px solid #cfe0ff;color:#31558f;border-radius:10px;padding:14px;margin:14px 0 4px}#lb{width:100%;padding:13px;margin-top:6px}
+@media(max-width:900px){#L{grid-template-columns:1fr}.lh{padding:30px}.lh h2{font-size:26px}}
+#t{position:fixed;right:18px;bottom:18px;background:var(--ink);color:#fff;padding:13px 17px;border-radius:10px;display:none;max-width:350px;z-index:9;border-left:5px solid #f79009}
+@media print{.side,.top,#pr,.nb{display:none!important}.shell{display:block}.ct{padding:0}.pg:not(#p-mis){display:none!important}}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:10px}.mini{padding:5px 9px;font-size:12px}td input{width:80px;padding:5px 7px}.fl{display:grid;gap:10px;margin-bottom:12px}
+@media(max-width:900px){.shell,.two{grid-template-columns:1fr}.side{position:static;height:auto}.stats{grid-template-columns:1fr 1fr}}
 </style></head><body>
-<div class="top"><div><span class="logo">UPC<i>Matrícula en línea</i></span><span class="srv">Atendido por: <b id="srv">…</b></span></div></div>
-<section class="hero"><h1>Arma tu horario 2026-20</h1><p>Elige una sección por curso. Te avisamos si dos horarios se cruzan.</p>
-<div class="leg"><span style="--k:#0f5c5c">Seleccionada</span><span style="--k:#e9b9b5">Cruce de horario</span><span style="--k:#c9821a">Pocas vacantes</span><span style="--k:#c9c5ba">Sin vacantes</span></div></section>
-<div class="wrap"><main class="cgrid" id="L"></main>
-<aside><div class="card" style="margin-bottom:14px"><h3>Tus datos</h3><input id="cod" placeholder="Código (ej. U202610123)" maxlength="12"><input id="nom" placeholder="Nombres y apellidos" maxlength="100"></div>
-<div class="card" style="margin-bottom:14px"><h3>Mi selección</h3><div id="S" class="cr">Aún no eliges cursos</div>
-<div style="display:flex;justify-content:space-between;margin-top:12px;font-weight:700"><span>Créditos</span><span><span id="C">0</span> / 22</span></div><div class="bar"><i id="P"></i></div>
-<button id="B" style="width:100%;padding:12px">Confirmar matrícula</button></div>
-<div class="card"><h3>Horario semanal</h3><div id="G" class="g"></div></div></aside></div><div id="t"></div>
+<div id="L"><div class="lh"><div class="brand"><div class="mark">UPC</div><div>Portal de matrícula<small>CICLO 2026-II</small></div></div>
+<h2>Arma tu horario y matricúlate en línea</h2><p>Elige tus secciones, revisa tu horario semanal sin cruces y confirma tu matrícula en pocos pasos.</p>
+<ul><li><b>2</b>carreras</li><li><b>120</b>cursos</li><li><b>22</b>créditos máx.</li></ul><small>Atendido por: <b id="srv2">…</b></small></div>
+<div class="lf"><div class="card"><h3>Bienvenido</h3><p class="cr" style="margin:4px 0 0">Elige cómo quieres ingresar</p>
+<div class="tabs"><button id="tE" class="on">Estudiante</button><button id="tA">Administrador</button></div>
+<div id="fE"><label>Código de alumno</label><input id="lc" maxlength="10" placeholder="U202610123" autocomplete="off"><div class="hint" id="lh">10 caracteres y empieza con U</div>
+<label>Nombres y apellidos</label><input id="ln" maxlength="60" placeholder="Ej. Ana Pérez" autocomplete="off"><div class="row2"><div><label>Carrera</label><select id="lca"></select></div><div><label>Ciclo</label><select id="lci"></select></div></div></div>
+<div id="fA" hidden><div class="note">Acceso de demostración al panel de administración: resumen de matrículas, inscritos con su código y nombre, y ocupación por sección.</div></div>
+<p id="lm" class="bad" style="min-height:20px;margin:10px 0 0"></p><button class="p" id="lb">Ingresar</button></div></div></div>
+<div class="shell" id="A" hidden><aside class="side"><div class="brand"><div class="mark">UPC</div><div>Matrícula<small>PORTAL ACADÉMICO</small></div></div><div id="nav"></div>
+<div class="who"><span id="who"></span><button id="out">Cerrar sesión</button></div></aside>
+<div><header class="top"><div>Portal › <b id="crumb"></b></div><div>Atendido por: <b id="srv">…</b> &nbsp; <span class="pill">PERIODO 2026-II</span></div></header>
+<div class="ct">
+<section class="pg" id="p-mat" hidden><h1>Matrícula en línea</h1><p class="sub">Elige una sección por curso. Te avisamos si dos horarios se cruzan.</p><div class="two"><div><div class="fl" style="grid-template-columns:1fr 170px"><input id="q" placeholder="Buscar curso"><select id="fci"></select></div><div class="grid" id="L1"></div></div>
+<aside class="card"><h3 style="margin-top:0">Mi selección</h3><div id="S" class="cr">Aún no eliges cursos</div><div style="display:flex;justify-content:space-between;margin:12px 0 6px;font-weight:700"><span>Créditos</span><span><span id="C">0</span> / 22</span></div><div class="bar"><i id="P" style="width:0"></i></div><button class="p" id="B" style="width:100%;margin-top:14px;padding:12px">Confirmar matrícula</button></aside></div></section>
+<section class="pg" id="p-hor" hidden><h1>Mi horario</h1><p class="sub">Semana tipo del periodo 2026-II.</p><div class="card" style="max-width:760px"><div class="g" id="G"></div></div></section>
+<section class="pg" id="p-mis" hidden><h1>Mi matrícula</h1><p class="sub">Cursos con matrícula confirmada y constancia.</p><div class="card" id="M"></div></section>
+<section class="pg" id="p-res" hidden><h1>Resumen de matrícula</h1><p class="sub">Se actualiza cada 5 segundos.</p><div class="stats" id="ST"></div><div class="two" style="grid-template-columns:1fr 1fr"><div class="card"><h3 style="margin-top:0">Matrículas por instancia</h3><div id="SV"></div></div><div class="card"><h3 style="margin-top:0">Por minuto (últimos 15 min)</h3><div id="MN"></div></div></div></section>
+<section class="pg" id="p-ins" hidden><h1>Inscritos</h1><p class="sub">Quién se matriculó y en qué curso.</p><div class="card"><div class="fl" style="grid-template-columns:1fr 140px 1fr auto"><select id="fca"></select><select id="fci2"></select><input id="fq" placeholder="Buscar alumno o código"><button class="p" id="ex">Exportar CSV</button></div><div id="IN"></div></div></section>
+<section class="pg" id="p-oc" hidden><h1>Ocupación por sección</h1><p class="sub">Cupos ocupados y vacantes libres.</p><div class="card"><div class="fl" style="grid-template-columns:1fr 140px"><select id="oca"></select><select id="oci"></select></div><div id="OC"></div></div></section>
+</div></div></div><div id="t"></div>
 <script>
-const D=['','Lun','Mar','Mié','Jue','Vie'],$=i=>document.getElementById(i),COL=['#0f5c5c','#2f5d8a','#7a4e9c','#b4533a','#5d7a2f','#a1752a','#2f7a64','#8a3f5d'];
-let S=[],sel=new Set(),mine=[],K={};
+const D=['','Lun','Mar','Mié','Jue','Vie'],$=i=>document.getElementById(i),COL=['#2457c5','#16834b','#7a4e9c','#b4533a','#5d7a2f','#a1752a','#2f7a9c','#8a3f5d'],NAV={res:'Resumen',ins:'Inscritos',oc:'Ocupación y vacantes',mat:'Matrícula en línea',hor:'Mi horario',mis:'Mi matrícula'},CAR={ISI:'Ing. de Sistemas de Información',ISW:'Ingeniería de Software'},CI=[1,2,3,4,5,6];
+let ME,S=[],sel=new Set(),mine=[],K={},pg,tm,R=null,IF=[];
 const esc=x=>String(x).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const opt=a=>a.map(([v,n])=>`<option value="${v}">${n}</option>`).join(''),cic=z=>CI.map(c=>[c,'Ciclo '+c]).concat(z?[]:[]);
+$('lca').innerHTML=opt(Object.entries(CAR));$('lci').innerHTML=opt(cic());$('fci').innerHTML=opt([[0,'Todos los ciclos']].concat(cic()));
+$('fca').innerHTML=opt([['','Todas las carreras']].concat(Object.entries(CAR)));$('fci2').innerHTML=opt([[0,'Todos los ciclos']].concat(cic()));
+$('oca').innerHTML=opt(Object.entries(CAR));$('oci').innerHTML=opt([[0,'Todos los ciclos']].concat(cic()));$('oci').value=1;
 function toast(m){const t=$('t');t.textContent=m;t.style.display='block';clearTimeout(t.h);t.h=setTimeout(()=>t.style.display='none',4200)}
+const api=async(a,b,q='')=>{const r=await fetch('api.php?a='+a+q,b?{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(b)}:{});const d=await r.json();d.s=r.status;if(d.servidor){$('srv').textContent=d.servidor;$('srv2').textContent=d.servidor}if(r.status===401&&a!=='login'){login();throw 0}return d};
+function login(){clearInterval(tm);$('A').hidden=true;$('L').hidden=false;$('lm').textContent=''}
+function enter(u){ME=u;$('L').hidden=true;$('A').hidden=false;const ad=u.rol==='admin';
+ $('nav').innerHTML=(ad?['res','ins','oc']:['mat','hor','mis']).map(k=>`<button class="nb" data-p="${k}">${NAV[k]}</button>`).join('');
+ $('who').innerHTML=`<b>${esc(u.nombre)}</b>${esc(u.codigo)} · ${ad?'Administrador':'Estudiante<br>'+esc(CAR[u.ca]||'')+' · Ciclo '+u.ci}`;if(!ad)$('fci').value=u.ci;go(ad?'res':'mat')}
+function go(p){pg=p;clearInterval(tm);document.querySelectorAll('.pg').forEach(e=>e.hidden=e.id!=='p-'+p);document.querySelectorAll('.nb').forEach(b=>b.classList.toggle('on',b.dataset.p===p));$('crumb').textContent=NAV[p];
+ if(ME.rol==='admin'){adm();if(p==='res'||p==='ins')tm=setInterval(adm,5000)}else stu()}
+$('nav').onclick=e=>{if(e.target.dataset.p)go(e.target.dataset.p)};
+let rol='alumno';const cv=()=>/^U[A-Za-z0-9]{9}$/.test($('lc').value.trim());
+function tab(r){rol=r;$('tE').classList.toggle('on',r==='alumno');$('tA').classList.toggle('on',r==='admin');$('fE').hidden=r!=='alumno';$('fA').hidden=r!=='admin';$('lm').textContent='';$('lb').textContent=r==='admin'?'Entrar como administrador':'Ingresar'}
+$('tE').onclick=()=>tab('alumno');$('tA').onclick=()=>tab('admin');
+$('lc').oninput=()=>{const v=$('lc').value=$('lc').value.toUpperCase().replace(/[^A-Z0-9]/g,'');const h=$('lh');h.className='hint'+(!v?'':cv()?' ok':' no');h.textContent=cv()?'Código válido':'10 caracteres y debe empezar con U ('+v.length+'/10)'};
+$('lb').onclick=async()=>{$('lm').textContent='';
+ if(rol==='alumno'){if(!cv())return $('lm').textContent='El código debe tener 10 caracteres y empezar con U (ej. U202610123).';if($('ln').value.trim().length<3)return $('lm').textContent='Ingresa tus nombres y apellidos.'}
+ const d=await api('login',{rol,codigo:$('lc').value.trim(),nombre:$('ln').value.trim(),carrera:$('lca').value,ciclo:+$('lci').value}).catch(()=>({}));d.ok?enter(d):$('lm').textContent=d.mensaje||'No se pudo ingresar'};
+[$('lc'),$('ln')].forEach(i=>i.onkeydown=e=>{if(e.key==='Enter')$('lb').click()});
+$('out').onclick=async()=>{await api('logout',{}).catch(()=>{});ME=null;sel.clear();login()};
 const by=id=>S.find(s=>s.id==id),chosen=()=>[...sel].map(by).filter(Boolean);
-const clash=s=>chosen().find(t=>t.id!=s.id&&t.dia==s.dia&&s.ini<t.fin&&t.ini<s.fin);
-const same=s=>chosen().find(t=>t.id!=s.id&&t.curso==s.curso);
-const cred=()=>chosen().reduce((a,s)=>a+ +s.creditos,0);
-function pick(id){const s=by(id);
- if(sel.has(id)){sel.delete(id);return draw()}
+const clash=s=>chosen().find(t=>t.id!=s.id&&t.dia==s.dia&&s.ini<t.fin&&t.ini<s.fin),same=s=>chosen().find(t=>t.id!=s.id&&t.curso==s.curso),cred=()=>chosen().reduce((a,s)=>a+ +s.creditos,0);
+function pick(id){const s=by(id);if(sel.has(id)){sel.delete(id);return draw()}
  const c=clash(s);if(c)return toast(`Cruce de horario: ${s.nombre} (sec. ${s.seccion}) coincide con ${c.nombre} (sec. ${c.seccion}), ${D[c.dia]} ${c.ini}:00–${c.fin}:00.`);
  const o=same(s);if(o)return toast(`Ya elegiste ${s.nombre} en la sección ${o.seccion}. Quítala para cambiar de horario.`);
- if(cred()+ +s.creditos>22)return toast('Superas el máximo de 22 créditos.');
- sel.add(id);draw()}
-function draw(){
- const g={};S.forEach(s=>(g[s.curso]=g[s.curso]||[]).push(s));
- Object.keys(g).forEach((k,i)=>K[k]=COL[i%8]);
- $('L').innerHTML=Object.values(g).map(a=>`<div class="card course" style="--c:${K[a[0].curso]}"><h2>${esc(a[0].nombre)}</h2><div class="cr">${esc(a[0].curso)} · ${a[0].creditos} créditos</div>`+a.map(s=>{
+ if(cred()+ +s.creditos>22)return toast('Superas el máximo de 22 créditos.');sel.add(id);draw()}
+async function stu(){const d=await api('cursos');S=d.secciones.map(s=>({...s,id:+s.id,dia:+s.dia,ini:+s.ini,fin:+s.fin,vacantes:+s.vacantes,ciclo:+s.ciclo}));mine=d.mias.map(Number);draw()}
+function draw(){const g={};S.forEach(s=>(g[s.curso]=g[s.curso]||[]).push(s));Object.keys(g).forEach((k,i)=>K[k]=COL[i%8]);const q=$('q').value.toLowerCase(),ci=+$('fci').value;
+ const L=Object.values(g).filter(a=>(!ci||a[0].ciclo===ci)&&(a[0].nombre.toLowerCase().includes(q)||a[0].curso.toLowerCase().includes(q)));
+ $('L1').innerHTML=L.map(a=>`<div class="card course" style="--c:${K[a[0].curso]}"><h3>${esc(a[0].nombre)}</h3><div class="cr">${esc(a[0].curso)} · Ciclo ${a[0].ciclo} · ${a[0].creditos} créditos</div>`+a.map(s=>{
   const on=sel.has(s.id),done=mine.includes(s.id),c=!on&&clash(s),o=!on&&same(s),full=s.vacantes<=0;
-  const lbl=done?'Inscrito':on?'Quitar':full?'Sin vacantes':'Agregar';
-  return `<div class="sec${on||done?' on':''}${c?' x':''}${full&&!done?' full':''}"><div><div class="when">Sec. ${esc(s.seccion)} · ${D[s.dia]} ${s.ini}:00–${s.fin}:00</div><div class="cr">${esc(s.docente)} · <span class="${s.vacantes>0&&s.vacantes<=5?'low':''}">${s.vacantes} vacantes</span></div>${c?`<div class="bad">Cruce con ${esc(c.nombre)}</div>`:''}${o?'<div class="cr">Ya elegiste otra sección</div>':''}</div><button class="${on?'o':''}" ${done||full||mine.length?'disabled':''} onclick="pick(${s.id})">${lbl}</button></div>`}).join('')+'</div>').join('');
- const ch=chosen();$('S').innerHTML=ch.length?ch.map(s=>`<div style="padding:5px 0;border-bottom:1px solid var(--l);color:var(--ink)"><b style="color:${K[s.curso]}">●</b> ${esc(s.nombre)} · Sec. ${esc(s.seccion)}</div>`).join(''):'Aún no eliges cursos';
- $('C').textContent=cred();$('P').style.width=Math.min(100,cred()/22*100)+'%';
- const src=mine.length?S.filter(x=>mine.includes(x.id)):ch;
- let h='<div></div>'+D.slice(1).map(d=>`<div style="text-align:center"><b>${d}</b></div>`).join('');
- for(let t=8;t<16;t++){h+=`<div>${t}h</div>`;for(let d=1;d<=5;d++){const s=src.find(x=>x.dia==d&&t>=x.ini&&t<x.fin);h+=s?`<div class="s" style="background:${K[s.curso]}">${esc(s.curso)}</div>`:'<div></div>'}}
- $('G').innerHTML=h;$('B').disabled=!ch.length||mine.length>0}
-async function load(){const d=await (await fetch('api.php?a=cursos')).json();
- S=d.secciones.map(s=>({...s,id:+s.id,dia:+s.dia,ini:+s.ini,fin:+s.fin,vacantes:+s.vacantes}));$('srv').textContent=d.servidor;draw()}
-$('cod').onchange=async()=>{const c=$('cod').value.trim();mine=[];sel.clear();
- if(c.length>=6){const d=await (await fetch('api.php?a=mis&codigo='+encodeURIComponent(c))).json();mine=(d.ids||[]).map(Number)}draw()};
-$('B').onclick=async()=>{
- const b={codigo:$('cod').value.trim(),nombre:$('nom').value.trim(),ids:[...sel]};
- if(!b.codigo||!b.nombre)return toast('Ingresa tu código y nombre.');
- $('B').disabled=true;
- try{const r=await fetch('api.php?a=matricular',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(b)}),d=await r.json();
-  toast(d.mensaje+' (servidor '+d.servidor+')');if(r.ok){sel.clear();mine=b.ids}}catch(e){toast('No se pudo conectar. Intenta de nuevo.')}
- await load().catch(()=>{});draw()};
-load().catch(()=>toast('No se pudieron cargar los cursos.'));
+  return `<div class="sec${on||done?' on':''}${c?' x':''}${full&&!done?' full':''}"><div><b>Sec. ${esc(s.seccion)} · ${D[s.dia]} ${s.ini}:00–${s.fin}:00</b><div class="cr">${esc(s.docente)} · <span class="${s.vacantes>0&&s.vacantes<=5?'low':''}">${s.vacantes} vacantes</span></div>${c?`<div class="bad">Cruce con ${esc(c.nombre)}</div>`:''}${o?'<div class="cr">Ya elegiste otra sección</div>':''}</div><button class="p ${on?'o':''}" ${done||full||mine.length?'disabled':''} onclick="pick(${s.id})">${done?'Inscrito':on?'Quitar':full?'Sin vacantes':'Agregar'}</button></div>`}).join('')+'</div>').join('')||'<div class="card">No hay cursos con ese filtro.</div>';
+ const ch=chosen();$('S').innerHTML=ch.length?ch.map(s=>`<div style="padding:5px 0;border-bottom:1px solid var(--l)"><b style="color:${K[s.curso]}">●</b> ${esc(s.nombre)} · Sec. ${esc(s.seccion)}</div>`).join(''):'Aún no eliges cursos';
+ $('C').textContent=cred();$('P').style.width=Math.min(100,cred()/22*100)+'%';$('B').disabled=!ch.length||mine.length>0;
+ const src=mine.length?S.filter(x=>mine.includes(x.id)):ch;let h='<div></div>'+D.slice(1).map(d=>`<div style="text-align:center"><b>${d}</b></div>`).join('');
+ for(let t=8;t<18;t++){h+=`<div>${t}h</div>`;for(let d=1;d<=5;d++){const s=src.find(x=>x.dia==d&&t>=x.ini&&t<x.fin);h+=s?`<div class="s" style="background:${K[s.curso]}">${esc(s.curso)}</div>`:'<div></div>'}}$('G').innerHTML=h;
+ const ms=S.filter(x=>mine.includes(x.id));$('M').innerHTML=ms.length?`<div class="brand" style="color:var(--navy);padding:0 0 10px"><div class="mark">UPC</div><div>Constancia de matrícula<small>PERIODO 2026-II</small></div></div><p><b>${esc(ME.nombre)}</b> · ${esc(ME.codigo)}<br>${esc(CAR[ME.ca]||'')} · Ciclo ${ME.ci}</p><table><tr><th>CURSO</th><th>SEC.</th><th>HORARIO</th><th>DOCENTE</th><th>CRÉD.</th></tr>`+ms.map(s=>`<tr><td>${esc(s.nombre)}</td><td>${esc(s.seccion)}</td><td>${D[s.dia]} ${s.ini}:00–${s.fin}:00</td><td>${esc(s.docente)}</td><td>${s.creditos}</td></tr>`).join('')+`</table><p class="cr">Total de créditos: ${ms.reduce((a,s)=>a+ +s.creditos,0)} · Emitida: ${new Date().toLocaleString()} · Atendido por: ${esc($('srv').textContent)}</p><button class="p" id="pr" onclick="window.print()">Imprimir constancia</button>`:'Aún no tienes matrícula confirmada.'}
+$('q').oninput=$('fci').onchange=draw;
+$('B').onclick=async()=>{$('B').disabled=true;try{const d=await api('matricular',{ids:[...sel]});toast(d.mensaje);if(d.ok){sel.clear()}}catch(e){}await stu()};
+const bar=(n,t)=>`<div class="bar"><i style="width:${t?Math.round(n/t*100):0}%"></i></div>`;
+async function adm(){R=await api('resumen');const cu=+R.cupo,oc=cu-R.libres;
+ $('ST').innerHTML=[['Alumnos matriculados',R.alumnos],['Inscripciones',R.inscripciones],['Cupos ocupados',oc+' de '+cu],['Instancias activas',R.servidores.length]].map(([a,b])=>`<div class="card stat"><span class="cr">${a}</span><b>${b}</b></div>`).join('');
+ $('SV').innerHTML=R.servidores.length?R.servidores.map(s=>`<div style="margin-bottom:10px"><div style="display:flex;justify-content:space-between"><span>${esc(s.servidor)}</span><b>${s.n}</b></div>${bar(s.n,R.inscripciones)}</div>`).join(''):'<span class="cr">Sin matrículas todavía</span>';
+ const mx=Math.max(1,...R.minuto.map(x=>+x.n));$('MN').innerHTML=R.minuto.length?R.minuto.map(x=>`<div style="display:grid;grid-template-columns:50px 1fr 40px;gap:8px;align-items:center;margin-bottom:6px"><span class="cr">${x.m}</span>${bar(+x.n,mx)}<b>${x.n}</b></div>`).join(''):'<span class="cr">Sin actividad reciente</span>';
+ if(pg==='oc')ocu();if(pg==='ins')await ins()}
+function ocu(){const ca=$('oca').value,ci=+$('oci').value,o=R.ocupacion.filter(s=>s.carrera===ca&&(!ci||+s.ciclo===ci));
+ $('OC').innerHTML='<table><tr><th>CURSO</th><th>CICLO</th><th>SEC.</th><th>HORARIO</th><th>OCUPACIÓN</th><th>VACANTES</th><th></th></tr>'+o.map(s=>`<tr><td>${esc(s.nombre)}</td><td>${s.ciclo}</td><td>${esc(s.seccion)}</td><td>${D[s.dia]} ${s.ini}:00–${s.fin}:00</td><td style="width:22%">${bar(s.cupo-s.vacantes,s.cupo)}</td><td><input type="number" min="0" max="500" id="v${s.id}" value="${s.vacantes}"> / ${s.cupo}</td><td><button class="p mini" onclick="vac(${s.id})">Guardar</button></td></tr>`).join('')+'</table>'}
+async function vac(id){const d=await api('admin_vacantes',{id,vacantes:+$('v'+id).value});toast(d.mensaje);await adm()}
+async function ins(){const d=await api('inscritos',null,'&carrera='+$('fca').value+'&ciclo='+$('fci2').value+'&q='+encodeURIComponent($('fq').value.trim()));IF=d.filas;
+ $('IN').innerHTML=IF.length?'<table><tr><th>CÓDIGO</th><th>ALUMNO</th><th>CARRERA</th><th>CICLO</th><th>CURSO</th><th>SEC.</th><th>INSTANCIA</th><th>HORA</th><th></th></tr>'+IF.map(f=>`<tr><td>${esc(f.codigo)}</td><td>${esc(f.nombre)}</td><td>${esc(f.carrera)}</td><td>${esc(f.ciclo)}</td><td>${esc(f.cursoNombre)}</td><td>${esc(f.seccion)}</td><td>${esc(f.servidor)}</td><td>${esc(f.fecha.slice(11,19))}</td><td><button class="p mini o" onclick="anular('${esc(f.codigo)}')">Anular</button></td></tr>`).join('')+'</table>':'Sin resultados.'}
+async function anular(c){if(!confirm('¿Anular toda la matrícula de '+c+'?'))return;const d=await api('admin_anular',{codigo:c});toast(d.mensaje);await adm()}
+$('ex').onclick=()=>{const f=x=>{x=String(x);if(/^[=+\-@]/.test(x))x="'"+x;return '"'+x.replace(/"/g,'""')+'"'};const l=[['codigo','nombre','carrera','ciclo','curso','seccion','instancia','fecha']].concat(IF.map(r=>[r.codigo,r.nombre,r.carrera,r.ciclo,r.cursoNombre,r.seccion,r.servidor,r.fecha]));
+ const a=document.createElement('a');a.href=URL.createObjectURL(new Blob(['\ufeff'+l.map(r=>r.map(f).join(',')).join('\n')],{type:'text/csv'}));a.download='inscritos.csv';a.click()};
+$('oca').onchange=$('oci').onchange=()=>ocu();$('fca').onchange=$('fci2').onchange=$('fq').oninput=()=>ins();
+api('yo').then(d=>d.ok&&enter(d)).catch(()=>{});
 </script></body></html>
